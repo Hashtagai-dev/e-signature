@@ -1,0 +1,26 @@
+{
+  "name": "e-signature",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Electronic signature app like Documenso or DocuSign: upload a PDF, place signature and other fields, send to recipients in order or in parallel, sign by secure link, reminders and expiry, tamper-evident audit trail, sealed final PDF with certificate of completion, templates and an API. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or Next.js",
+    "NestJS",
+    "PostgreSQL",
+    "pdf-lib",
+    "S3-compatible storage"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in documenso/documenso, OpenSign, DocuSeal, the EU eIDAS regulation, the US ESIGN Act and UETA, PDF/PAdES signature docs and pdf-lib (no code copied)"
+}
